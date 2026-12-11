@@ -1,6 +1,8 @@
-# QtData Site 路线图
+# QtCloud Data Site 路线图（量潮数据云门户）
 
-一格一验收，顺序由洞察撑着。档案侧五篇在 `data/profile/qtdata-site/`，文件与本仓同名。
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/site`（部署 data.cloud.quanttide.com）。本路线改的是量潮数据云门户，**不是** `quanttide/qtdata` 的量潮数据展示站（`qtdata-site` 待单独取证立路线）。
+
+一格一验收，顺序由洞察撑着。档案侧五篇在 `data/profile/qtcloud-data-site/`，文件与本仓同名。
 
 ## 读者与标准（本次定的）
 
@@ -35,6 +37,6 @@
 
 ## 依据
 
-档案（`data/profile/qtdata-site/` 四篇）与仓内现状（2026-12-11 实读 `src/site/src/App.tsx`）：hero 已有 `h1` 量潮数据云、一句 tagline「把数据采集做成可复跑的配方，交付可验收的数据」与一段 intro；`section.clouds` 已有三张卡并带真实入口——工作台（studio）、配方清单（lite）、代码仓库（GitHub），状态标记「入口/已上线」齐全。
+档案（`data/profile/qtcloud-data-site/` 四篇）与仓内现状（2026-12-11 实读 `src/site/src/App.tsx`）：hero 已有 `h1` 量潮数据云、一句 tagline「把数据采集做成可复跑的配方，交付可验收的数据」与一段 intro；`section.clouds` 已有三张卡并带真实入口——工作台（studio）、配方清单（lite）、代码仓库（GitHub），状态标记「入口/已上线」齐全。
 
 **已有什么、缺什么**：定位句与入口在，缺的是外部读者看得懂——tagline 里的「配方」是内部概念，三张卡只写做什么、没写「谁去用」，能力清单（每块能干什么）也还没有。所以本路线不是从零建站，是校订与补齐。归属仓：`quanttide-data/apps/qtcloud-data/src/site`。
