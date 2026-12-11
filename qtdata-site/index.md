@@ -30,4 +30,6 @@
 
 ## 依据
 
-档案（`data/profile/qtdata-site/` 四篇）与仓内现状：`src/site/src/App.tsx` 70 行，只有 `section.hero`（一句「量潮数据云」）与 `section.clouds`（产品名列表）。归属仓：`quanttide-data/apps/qtcloud-data/src/site`。
+档案（`data/profile/qtdata-site/` 四篇）与仓内现状（2026-12-11 实读 `src/site/src/App.tsx`）：hero 已有 `h1` 量潮数据云、一句 tagline「把数据采集做成可复跑的配方，交付可验收的数据」与一段 intro；`section.clouds` 已有三张卡并带真实入口——工作台（studio）、配方清单（lite）、代码仓库（GitHub），状态标记「入口/已上线」齐全。
+
+**已有什么、缺什么**：定位句与入口在，缺的是外部读者看得懂——tagline 里的「配方」是内部概念，三张卡只写做什么、没写「谁去用」，能力清单（每块能干什么）也还没有。所以本路线不是从零建站，是校订与补齐。归属仓：`quanttide-data/apps/qtcloud-data/src/site`。
